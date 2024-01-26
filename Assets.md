@@ -1,4 +1,4 @@
-# Assets
+# Illustrations
 
 HopFront utilizes free illustrations from unDraw, available at https://undraw.co/illustrations. 
 
